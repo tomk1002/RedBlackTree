@@ -20,6 +20,8 @@ typedef struct {
 
 rbtree *new_rbtree(void);
 void delete_rbtree(rbtree *);
+// void print_tree(const rbtree* t);
+// void print_tree_structure(const rbtree *t, node_t *p, char *prefix, int is_last, int black_depth);
 
 node_t *rbtree_insert(rbtree *, const key_t);
 node_t *rbtree_find(const rbtree *, const key_t);
